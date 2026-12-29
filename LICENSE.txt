@@ -1,0 +1,11 @@
+© 2026 Евгений Селезнев (DarkmasEvgen). Все права защищены.
+Игру можно бесплатно скачивать и играть в неё в личных целях.
+Без письменного разрешения автора запрещено распространять, перезаливать,
+продавать, изменять игру и использовать её материалы, в том числе в Steam
+и других магазинах. 
+
+Официальные источники:
+GitHub: https://github.com/DarkmasEvgen/CoinGuy
+Telegram: https://t.me/+phYptbbyT5M3ZGFi
+
+All rights reserved. No redistribution, resale or modification without written permission.
