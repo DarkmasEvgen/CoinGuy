@@ -6,10 +6,6 @@
 
 **Пиксельный 2D-платформер, сделанный для любимых подписчиков канала DarkmasEvgen**
 
-[![Версия](https://img.shields.io/github/v/release/DarkmasEvgen/CoinGuy?label=версия&color=6a1fb0&style=for-the-badge)](https://github.com/DarkmasEvgen/CoinGuy/releases/latest)
-![Платформа](https://img.shields.io/badge/платформа-Windows-2b1a7a?style=for-the-badge)
-![Цена](https://img.shields.io/badge/цена-бесплатно-2ea44f?style=for-the-badge)
-
 ## [⬇️ СКАЧАТЬ ИГРУ](https://github.com/DarkmasEvgen/CoinGuy/releases/latest)
 
 </div>
