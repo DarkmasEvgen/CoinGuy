@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="screenshots/Banner.png" alt="Coin Guy: A Flarewake Story" width="70%">
 
@@ -6,21 +6,21 @@
 
 **Пиксельный 2D-платформер, сделанный одним человеком**
 
-[!\[Версия](https://img.shields.io/github/v/release/DarkmasEvgen/CoinGuy?label=версия\&color=6a1fb0\&style=for-the-badge)](https://github.com/DarkmasEvgen/CoinGuy/releases/latest)
-!\[Платформа](https://img.shields.io/badge/платформа-Windows-2b1a7a?style=for-the-badge)
-!\[Цена](https://img.shields.io/badge/цена-бесплатно-2ea44f?style=for-the-badge)
+[![Версия](https://img.shields.io/github/v/release/DarkmasEvgen/CoinGuy?label=версия&color=6a1fb0&style=for-the-badge)](https://github.com/DarkmasEvgen/CoinGuy/releases/latest)
+![Платформа](https://img.shields.io/badge/платформа-Windows-2b1a7a?style=for-the-badge)
+![Цена](https://img.shields.io/badge/цена-бесплатно-2ea44f?style=for-the-badge)
 
 ## [⬇️ СКАЧАТЬ ИГРУ](https://github.com/DarkmasEvgen/CoinGuy/releases/latest)
 
 </div>
 
-\---
+---
 
 ## 🪙 Об игре
 
 Около **5 часов** приключений: прыжки по платформам, сражения, ловушки и секреты. Игра полностью бесплатная и сделана для подписчиков моего YouTube-канала.
 
-|||
+|Что в игре|Подробности|
 |-|-|
 |⚔️ **Враги**|Сотни противников на пути|
 |🪤 **Ловушки**|Много разных способов проверить твою реакцию|
@@ -52,8 +52,8 @@
 3. Распакуй **всю папку** в удобное место.
 4. Запусти `Coin Guy - A Flarewake Story.exe`.
 
-> \[!NOTE]
-> Windows может показать окно «Система Windows защитила ваш компьютер», потому что у игры нет платной цифровой подписи. Если ты скачал игру по ссылке отсюда, нажми \*\*Подробнее → Выполнить в любом случае\*\*.
+> [!NOTE]
+> Windows может показать окно «Система Windows защитила ваш компьютер», потому что у игры нет платной цифровой подписи. Если ты скачал игру по ссылке отсюда, нажми **Подробнее → Выполнить в любом случае**.
 
 ## 🐞 Нашёл баг?
 
